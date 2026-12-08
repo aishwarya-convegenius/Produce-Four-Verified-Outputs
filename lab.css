@@ -1,0 +1,6 @@
+/* Produce Four Verified Outputs: small additions to the shared deck styles */
+.saa-vo { display: none !important; }
+.mc2-hint { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.4; }
+.mc2-hint b { color: var(--blue-pale); font-weight: 700; }
+.mc2-dup { margin: 0; }
+.mc2-task-card textarea.mc2-t { resize: none; line-height: 1.45; }

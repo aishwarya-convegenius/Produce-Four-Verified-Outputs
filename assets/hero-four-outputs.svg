@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="180" viewBox="0 0 620 180" role="img" font-family="Instrument Sans,Arial,sans-serif">
+<title>Four different outputs. Each one is checked against a named source and ends with a decision.</title>
+<g fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+<rect x="12" y="34" width="132" height="96" rx="16" fill="rgba(91,118,255,0.14)" stroke="#5B76FF"/>
+<rect x="160" y="34" width="132" height="96" rx="16" fill="rgba(91,118,255,0.14)" stroke="#5B76FF"/>
+<rect x="308" y="34" width="132" height="96" rx="16" fill="rgba(91,118,255,0.14)" stroke="#5B76FF"/>
+<rect x="456" y="34" width="132" height="96" rx="16" fill="rgba(91,118,255,0.14)" stroke="#5B76FF"/>
+<line x1="28" y1="90" x2="128" y2="90" stroke="#8FA0FF"/><line x1="176" y1="90" x2="276" y2="90" stroke="#8FA0FF"/><line x1="324" y1="90" x2="424" y2="90" stroke="#8FA0FF"/><line x1="472" y1="90" x2="572" y2="90" stroke="#8FA0FF"/>
+<line x1="28" y1="104" x2="100" y2="104" stroke="#8FA0FF"/><line x1="176" y1="104" x2="248" y2="104" stroke="#8FA0FF"/><line x1="324" y1="104" x2="396" y2="104" stroke="#8FA0FF"/><line x1="472" y1="104" x2="544" y2="104" stroke="#8FA0FF"/>
+<circle cx="128" cy="34" r="14" fill="#14192B" stroke="#F3AB31"/><polyline points="121.5 34 126.5 39 135 29" stroke="#F3AB31"/>
+<circle cx="276" cy="34" r="14" fill="#14192B" stroke="#F3AB31"/><polyline points="269.5 34 274.5 39 283 29" stroke="#F3AB31"/>
+<circle cx="424" cy="34" r="14" fill="#14192B" stroke="#F3AB31"/><polyline points="417.5 34 422.5 39 431 29" stroke="#F3AB31"/>
+<circle cx="572" cy="34" r="14" fill="#14192B" stroke="#F3AB31"/><polyline points="565.5 34 570.5 39 579 29" stroke="#F3AB31"/>
+</g>
+<g fill="#F6F4EF" font-size="15" font-weight="700" text-anchor="middle">
+<text x="78" y="66">Output 1</text><text x="226" y="66">Output 2</text><text x="374" y="66">Output 3</text><text x="522" y="66">Output 4</text></g>
+<g fill="#AEB6D4" font-size="12" text-anchor="middle"><text x="78" y="152">source, sums, decision</text><text x="226" y="152">source, sums, decision</text><text x="374" y="152">source, sums, decision</text><text x="522" y="152">source, sums, decision</text></g>
+</svg>
